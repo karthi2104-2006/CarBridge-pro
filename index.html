@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarBridge Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Joystick Library -->
+    <script src="https://cdn.jsdelivr.net/npm/nipplejs@0.10.1/dist/nipplejs.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>🚗 CarBridge Pro</h1>
+
+        <div class="statusBar">
+
+            <div id="connection">
+                🔴 Disconnected
+            </div>
+
+            <div id="batteryContainer">
+
+    <div id="batteryFill"></div>
+
+    <span id="batteryText">
+
+        100%
+
+    </span>
+
+</div>
+
+        </div>
+
+    </header>
+
+    <!-- Camera Section -->
+    <section class="cameraSection">
+
+<h2>📹 Live Camera</h2>
+
+<div id="cameraBox">
+
+<iframe
+id="cameraStream"
+src="https://vdo.ninja/?view=dropquitef&room=carbridge&solo"
+width="100%"
+height="100%"
+frameborder="0"
+allow="camera; microphone; autoplay; fullscreen"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+    <!-- Controller -->
+
+    <section class="controllerSection">
+
+        <h2>🎮 Controller</h2>
+
+        <div id="joystickZone"></div>
+
+    </section>
+
+    <!-- Speed -->
+
+    <section class="speedSection">
+
+        <label>
+
+            🚗 Speed
+
+        </label>
+
+        <input
+            type="range"
+            id="speed"
+            min="1"
+            max="4"
+            value="4">
+
+        <div id="speedValue">
+
+            Level 4
+
+        </div>
+
+    </section>
+
+    <!-- Controls -->
+
+    <section class="controlButtons">
+
+    <button id="horn">
+        🔊 Horn
+    </button>
+
+    <button id="light">
+        💡 Lights
+    </button>
+
+    <button id="stop">
+        🛑 STOP
+    </button>
+
+</section>
+
+    <!-- Information -->
+
+    <section class="info">
+
+        <div>
+
+            Current Command :
+
+            <span id="command">
+
+                STOP
+
+            </span>
+
+        </div>
+
+        <div>
+
+            Last Update :
+
+            <span id="lastUpdate">
+
+                --
+
+            </span>
+
+        </div>
+
+    </section>
+
+    <!-- Future Features -->
+
+    <section class="future">
+
+        <button id="photo">
+
+            📸 Photo
+
+        </button>
+
+        <button id="record">
+
+            🎥 Record
+
+        </button>
+
+    </section>
+
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/nipplejs/0.10.1/nipplejs.min.js"></script>
+<script type="module" src="script.js"></script>
+
+</body>
+</html>

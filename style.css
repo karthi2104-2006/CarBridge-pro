@@ -1,0 +1,278 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#111827;
+    color:white;
+}
+
+.container{
+    max-width:450px;
+    margin:auto;
+    padding:20px;
+}
+
+/* ---------- Header ---------- */
+
+header h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.statusBar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#1F2937;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+/* ---------- Camera ---------- */
+
+.cameraSection{
+    background:#1F2937;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.cameraSection h2{
+    margin-bottom:10px;
+}
+
+#cameraBox{
+    width:100%;
+    height:240px;
+    border:2px dashed #555;
+    border-radius:12px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0F172A;
+}
+
+.cameraPlaceholder{
+    color:#9CA3AF;
+    text-align:center;
+    font-size:20px;
+}
+
+/* ---------- Controller ---------- */
+
+.controllerSection{
+    background:#1F2937;
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.controllerSection h2{
+    margin-bottom:15px;
+}
+
+#joystickZone{
+    width:250px;
+    height:250px;
+    margin:20x auto;
+    position: relative;
+}
+
+/* ---------- Speed ---------- */
+
+.speedSection{
+    background:#1F2937;
+    border-radius:12px;
+    padding:15px;
+    margin-bottom:20px;
+}
+
+.speedSection label{
+    display:block;
+    margin-bottom:10px;
+}
+
+#speed{
+    width:100%;
+}
+
+#speedValue{
+    margin-top:10px;
+    text-align:center;
+    font-size:18px;
+}
+
+/* ---------- Buttons ---------- */
+
+.controlButtons{
+
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;
+
+}
+
+.controlButtons button{
+
+    flex:1;
+    height:60px;
+    border:none;
+    border-radius:12px;
+    font-size:20px;
+    cursor:pointer;
+
+}
+
+#horn{
+
+    background:#F59E0B;
+    color:black;
+
+}
+
+#light{
+
+    background:#3B82F6;
+    color:white;
+
+}
+
+button:active{
+
+    transform:scale(0.96);
+
+}
+
+/* ---------- Info ---------- */
+
+.info{
+
+    background:#1F2937;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:20px;
+
+}
+
+.info div{
+
+    margin:10px 0;
+
+}
+
+/* ---------- Future ---------- */
+
+.future{
+
+    display:flex;
+    gap:15px;
+
+}
+
+.future button{
+
+    flex:1;
+    height:55px;
+    border:none;
+    border-radius:12px;
+    background:#10B981;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+
+}
+
+/* ---------- Mobile ---------- */
+
+@media(max-width:500px){
+
+    .container{
+
+        padding:12px;
+
+    }
+
+    #joystickZone{
+
+        width:180px;
+        height:180px;
+
+    }
+
+    .controlButtons button{
+
+        font-size:18px;
+
+    }
+
+}
+#cameraStream{
+
+width:100%;
+
+height:100%;
+
+border:none;
+
+border-radius:15px;
+
+}
+#stop{
+
+    background:red;
+
+    color:white;
+
+}
+#batteryContainer{
+
+    width:120px;
+
+    height:24px;
+
+    background:#444;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+#batteryFill{
+
+    width:100%;
+
+    height:100%;
+
+    background:limegreen;
+
+    transition:.3s;
+
+}
+
+#batteryText{
+
+    position:absolute;
+
+    left:50%;
+
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    color:white;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+}
